@@ -1,5 +1,6 @@
 # Byte-compiled / optimized / DLL files
 __pycache__/
+.ipynb_checkpoints/
 *.py[codz]
 *$py.class
 
@@ -155,9 +156,23 @@ activemq-data/
 .venv
 env/
 venv/
+.venv/
 ENV/
 env.bak/
 venv.bak/
+
+# data (large / regenerable)
+data/raw/
+data/interim/
+data/processed/*
+!data/processed/.gitkeep
+
+# fitted artifacts (regenerable from the notebook)
+models/preprocessing/*.joblib
+models/preprocessing/tokenizer_finbert/
+*.npz
+*.parquet
+
 
 # Conda environments
 conda-meta/
@@ -221,3 +236,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+models/ner/
+models/entity_linking/linker_profiles.joblib
+data/raw/
+data/interim/
+data/processed/
