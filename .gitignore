@@ -95,3 +95,4 @@ desktop.ini
 !data/processed/.gitkeep
 !data/external/.gitkeep
 !models/.gitkeep
+/models
