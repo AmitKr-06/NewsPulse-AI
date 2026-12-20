@@ -1,4 +1,4 @@
-from setuptools import find_packages, setup
+﻿from setuptools import find_packages, setup
 
 setup(
     name="newspulse-ai",
@@ -12,4 +12,7 @@ setup(
     ),
     author="Amit Kumar",
     license="",
+    install_requires=[
+        "mlflow==3.18.2",
+    ],
 )

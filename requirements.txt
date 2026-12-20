@@ -1,4 +1,4 @@
-# ---- PyTorch (installed separately with the CUDA build) ----
+﻿# ---- PyTorch (installed separately with the CUDA build) ----
 # pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
 # torch
 # torchvision
@@ -48,7 +48,7 @@ statsmodels
 xgboost
 
 # Experiment tracking (optional but useful) 
-mlflow
+mlflow==3.18.2
 
 # Database 
 SQLAlchemy>=2.0,<3.0
