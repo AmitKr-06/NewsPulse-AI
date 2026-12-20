@@ -1,0 +1,99 @@
+target,series,date,forecast,model
+volume_total,Total daily volume,2025-11-13,1291.8331272386365,EXP-03b Holt-Winters
+volume_total,Total daily volume,2025-11-14,1264.49987668727,EXP-03b Holt-Winters
+volume_total,Total daily volume,2025-11-15,749.4999897221046,EXP-03b Holt-Winters
+volume_total,Total daily volume,2025-11-16,714.6667401295579,EXP-03b Holt-Winters
+volume_total,Total daily volume,2025-11-17,1180.8335739719705,EXP-03b Holt-Winters
+volume_total,Total daily volume,2025-11-18,1282.1668836735632,EXP-03b Holt-Winters
+volume_total,Total daily volume,2025-11-19,1289.1429825733715,EXP-03b Holt-Winters
+volume_company,Tracked-company basket,2025-11-13,43.63394061485117,EXP-03b Holt-Winters
+volume_company,Tracked-company basket,2025-11-14,26.846683224829725,EXP-03b Holt-Winters
+volume_company,Tracked-company basket,2025-11-15,1.7259734190061486,EXP-03b Holt-Winters
+volume_company,Tracked-company basket,2025-11-16,0.9386238368502191,EXP-03b Holt-Winters
+volume_company,Tracked-company basket,2025-11-17,32.31809945732015,EXP-03b Holt-Winters
+volume_company,Tracked-company basket,2025-11-18,47.86458911889525,EXP-03b Holt-Winters
+volume_company,Tracked-company basket,2025-11-19,49.78891837893684,EXP-03b Holt-Winters
+si_market,Market SI,2025-11-13,-10.780022155441655,EXP-02b MA(7)
+si_market,Market SI,2025-11-14,-10.780022155441655,EXP-02b MA(7)
+si_market,Market SI,2025-11-15,-10.780022155441655,EXP-02b MA(7)
+si_market,Market SI,2025-11-16,-10.780022155441655,EXP-02b MA(7)
+si_market,Market SI,2025-11-17,-10.780022155441655,EXP-02b MA(7)
+si_market,Market SI,2025-11-18,-10.780022155441655,EXP-02b MA(7)
+si_market,Market SI,2025-11-19,-10.780022155441655,EXP-02b MA(7)
+si_company,Tracked-company basket SI,2025-11-13,0.4213726010287147,EXP-03a SES
+si_company,Tracked-company basket SI,2025-11-14,0.4213726010287147,EXP-03a SES
+si_company,Tracked-company basket SI,2025-11-15,0.4213726010287147,EXP-03a SES
+si_company,Tracked-company basket SI,2025-11-16,0.4213726010287147,EXP-03a SES
+si_company,Tracked-company basket SI,2025-11-17,0.4213726010287147,EXP-03a SES
+si_company,Tracked-company basket SI,2025-11-18,0.4213726010287147,EXP-03a SES
+si_company,Tracked-company basket SI,2025-11-19,0.4213726010287147,EXP-03a SES
+industry_volume,Business & Economy,2025-11-13,268.07035887041525,EXP-03b Holt-Winters
+industry_volume,Business & Economy,2025-11-14,221.98745292717786,EXP-03b Holt-Winters
+industry_volume,Business & Economy,2025-11-15,48.406322910098396,EXP-03b Holt-Winters
+industry_volume,Business & Economy,2025-11-16,39.8217606081123,EXP-03b Holt-Winters
+industry_volume,Business & Economy,2025-11-17,226.07782280902202,EXP-03b Holt-Winters
+industry_volume,Business & Economy,2025-11-18,261.6659752892867,EXP-03b Holt-Winters
+industry_volume,Business & Economy,2025-11-19,276.9880082751613,EXP-03b Holt-Winters
+industry_volume,Crime & Law,2025-11-13,92.66662659518806,EXP-03b Holt-Winters
+industry_volume,Crime & Law,2025-11-14,94.83307799371254,EXP-03b Holt-Winters
+industry_volume,Crime & Law,2025-11-15,38.49992442026637,EXP-03b Holt-Winters
+industry_volume,Crime & Law,2025-11-16,43.99994892309997,EXP-03b Holt-Winters
+industry_volume,Crime & Law,2025-11-17,84.33292877352196,EXP-03b Holt-Winters
+industry_volume,Crime & Law,2025-11-18,84.16625704548994,EXP-03b Holt-Winters
+industry_volume,Crime & Law,2025-11-19,92.71465196037187,EXP-03b Holt-Winters
+industry_volume,Education,2025-11-13,9.64031881009599,EXP-03b Holt-Winters
+industry_volume,Education,2025-11-14,11.440718660930361,EXP-03b Holt-Winters
+industry_volume,Education,2025-11-15,4.07481747718459,EXP-03b Holt-Winters
+industry_volume,Education,2025-11-16,5.875509953676989,EXP-03b Holt-Winters
+industry_volume,Education,2025-11-17,14.842697859448727,EXP-03b Holt-Winters
+industry_volume,Education,2025-11-18,15.643184829438987,EXP-03b Holt-Winters
+industry_volume,Education,2025-11-19,12.577059838728545,EXP-03b Holt-Winters
+industry_volume,Entertainment & Culture,2025-11-13,93.45384184214963,EXP-03b Holt-Winters
+industry_volume,Entertainment & Culture,2025-11-14,121.44998848418409,EXP-03b Holt-Winters
+industry_volume,Entertainment & Culture,2025-11-15,81.78325548117238,EXP-03b Holt-Winters
+industry_volume,Entertainment & Culture,2025-11-16,62.11187133284672,EXP-03b Holt-Winters
+industry_volume,Entertainment & Culture,2025-11-17,86.60937079133048,EXP-03b Holt-Winters
+industry_volume,Entertainment & Culture,2025-11-18,89.10480692731552,EXP-03b Holt-Winters
+industry_volume,Entertainment & Culture,2025-11-19,94.82474048111723,EXP-03b Holt-Winters
+industry_volume,Environment & Climate,2025-11-13,46.096140504780706,EXP-03b Holt-Winters
+industry_volume,Environment & Climate,2025-11-14,39.35332415120211,EXP-03b Holt-Winters
+industry_volume,Environment & Climate,2025-11-15,25.95026824986079,EXP-03b Holt-Winters
+industry_volume,Environment & Climate,2025-11-16,30.536911443102408,EXP-03b Holt-Winters
+industry_volume,Environment & Climate,2025-11-17,47.46346331060562,EXP-03b Holt-Winters
+industry_volume,Environment & Climate,2025-11-18,53.723011394373344,EXP-03b Holt-Winters
+industry_volume,Environment & Climate,2025-11-19,55.431112240051284,EXP-03b Holt-Winters
+industry_volume,Health & Medicine,2025-11-13,39.16666559268698,EXP-03b Holt-Winters
+industry_volume,Health & Medicine,2025-11-14,32.9999992951192,EXP-03b Holt-Winters
+industry_volume,Health & Medicine,2025-11-15,24.16666682889521,EXP-03b Holt-Winters
+industry_volume,Health & Medicine,2025-11-16,21.33333375125671,EXP-03b Holt-Winters
+industry_volume,Health & Medicine,2025-11-17,39.499999516812686,EXP-03b Holt-Winters
+industry_volume,Health & Medicine,2025-11-18,42.83333280541727,EXP-03b Holt-Winters
+industry_volume,Health & Medicine,2025-11-19,36.571428734491086,EXP-03b Holt-Winters
+industry_volume,Politics & Government,2025-11-13,266.4999501299815,EXP-03b Holt-Winters
+industry_volume,Politics & Government,2025-11-14,264.6667788578894,EXP-03b Holt-Winters
+industry_volume,Politics & Government,2025-11-15,141.99999487893015,EXP-03b Holt-Winters
+industry_volume,Politics & Government,2025-11-16,151.66663735198392,EXP-03b Holt-Winters
+industry_volume,Politics & Government,2025-11-17,238.49990728879087,EXP-03b Holt-Winters
+industry_volume,Politics & Government,2025-11-18,257.3333154146318,EXP-03b Holt-Winters
+industry_volume,Politics & Government,2025-11-19,269.00008054830124,EXP-03b Holt-Winters
+industry_volume,Society & Lifestyle,2025-11-13,89.83332477330745,EXP-03b Holt-Winters
+industry_volume,Society & Lifestyle,2025-11-14,91.00000383096355,EXP-03b Holt-Winters
+industry_volume,Society & Lifestyle,2025-11-15,71.1666621573684,EXP-03b Holt-Winters
+industry_volume,Society & Lifestyle,2025-11-16,68.66665931392346,EXP-03b Holt-Winters
+industry_volume,Society & Lifestyle,2025-11-17,85.83333772778359,EXP-03b Holt-Winters
+industry_volume,Society & Lifestyle,2025-11-18,90.8333373203246,EXP-03b Holt-Winters
+industry_volume,Society & Lifestyle,2025-11-19,77.42856881229127,EXP-03b Holt-Winters
+industry_volume,Sports,2025-11-13,216.41382970998168,EXP-03b Holt-Winters
+industry_volume,Sports,2025-11-14,237.01436906960933,EXP-03b Holt-Winters
+industry_volume,Sports,2025-11-15,240.96472549050873,EXP-03b Holt-Winters
+industry_volume,Sports,2025-11-16,222.0659169685454,EXP-03b Holt-Winters
+industry_volume,Sports,2025-11-17,211.00715025632735,EXP-03b Holt-Winters
+industry_volume,Sports,2025-11-18,215.45302535847227,EXP-03b Holt-Winters
+industry_volume,Sports,2025-11-19,200.97517050061376,EXP-03b Holt-Winters
+industry_volume,Technology & Science,2025-11-13,118.82609324830133,EXP-03b Holt-Winters
+industry_volume,Technology & Science,2025-11-14,100.30100600711886,EXP-03b Holt-Winters
+industry_volume,Technology & Science,2025-11-15,24.775697101152616,EXP-03b Holt-Winters
+industry_volume,Technology & Science,2025-11-16,22.583987649387495,EXP-03b Holt-Winters
+industry_volume,Technology & Science,2025-11-17,102.39177584502752,EXP-03b Holt-Winters
+industry_volume,Technology & Science,2025-11-18,128.86653952173498,EXP-03b Holt-Winters
+industry_volume,Technology & Science,2025-11-19,127.3014433276368,EXP-03b Holt-Winters

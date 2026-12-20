@@ -1,0 +1,233 @@
+{
+  "exp7_numbers": {
+    "keep_numbers": {
+      "macro_f1": 0.7396,
+      "vocab_size": 38678.0,
+      "n_features": 38678.0,
+      "neg_in_vocab": 12.0,
+      "seconds": 3.3
+    },
+    "numbers->num": {
+      "macro_f1": 0.7403,
+      "vocab_size": 35764.0,
+      "n_features": 35764.0,
+      "neg_in_vocab": 12.0,
+      "seconds": 3.4
+    }
+  },
+  "exp7_numbers_cv": "see printed output",
+  "exp1_raw_vs_clean": {
+    "raw_lowercase_only": {
+      "macro_f1": 0.7342,
+      "vocab_size": 38993.0,
+      "n_features": 38993.0,
+      "neg_in_vocab": 12.0,
+      "seconds": 4.1
+    },
+    "cleaned": {
+      "macro_f1": 0.7331,
+      "vocab_size": 38940.0,
+      "n_features": 38940.0,
+      "neg_in_vocab": 12.0,
+      "seconds": 3.2
+    }
+  },
+  "exp2_stem_vs_lemma": {
+    "none": {
+      "macro_f1": 0.7331,
+      "vocab_size": 38940.0,
+      "n_features": 38940.0,
+      "neg_in_vocab": 12.0,
+      "seconds": 3.2
+    },
+    "stemming": {
+      "macro_f1": 0.7381,
+      "vocab_size": 29026.0,
+      "n_features": 29026.0,
+      "neg_in_vocab": 9.0,
+      "seconds": 3.6
+    },
+    "lemmatized": {
+      "macro_f1": 0.7387,
+      "vocab_size": 29509.0,
+      "n_features": 29509.0,
+      "neg_in_vocab": 12.0,
+      "seconds": 3.4
+    }
+  },
+  "exp3_stopwords": {
+    "retain_all": {
+      "macro_f1": 0.7331,
+      "vocab_size": 38940.0,
+      "n_features": 38940.0,
+      "neg_in_vocab": 12.0,
+      "seconds": 3.3
+    },
+    "standard_removal": {
+      "macro_f1": 0.7378,
+      "vocab_size": 38640.0,
+      "n_features": 38640.0,
+      "neg_in_vocab": 2.0,
+      "seconds": 3.0
+    },
+    "safe_removal": {
+      "macro_f1": 0.7396,
+      "vocab_size": 38678.0,
+      "n_features": 38678.0,
+      "neg_in_vocab": 12.0,
+      "seconds": 3.4
+    }
+  },
+  "exp4_ngrams": {
+    "ngram_(1, 1)": {
+      "macro_f1": 0.7385,
+      "vocab_size": 27477.0,
+      "n_features": 27477.0,
+      "neg_in_vocab": 12.0,
+      "seconds": 2.9,
+      "cv_mean": 0.7364,
+      "cv_std": 0.0092
+    },
+    "ngram_(1, 2)": {
+      "macro_f1": 0.7338,
+      "vocab_size": 88825.0,
+      "n_features": 88825.0,
+      "neg_in_vocab": 12.0,
+      "seconds": 6.3,
+      "cv_mean": 0.7378,
+      "cv_std": 0.0088
+    },
+    "ngram_(1, 3)": {
+      "macro_f1": 0.7308,
+      "vocab_size": 105010.0,
+      "n_features": 105010.0,
+      "neg_in_vocab": 12.0,
+      "seconds": 8.1,
+      "cv_mean": 0.7373,
+      "cv_std": 0.0084
+    }
+  },
+  "exp5_vocab_size": {
+    "5000": {
+      "macro_f1": 0.727,
+      "vocab_size": 5000.0,
+      "n_features": 5000.0,
+      "neg_in_vocab": 10.0,
+      "seconds": 7.1
+    },
+    "10000": {
+      "macro_f1": 0.7308,
+      "vocab_size": 10000.0,
+      "n_features": 10000.0,
+      "neg_in_vocab": 10.0,
+      "seconds": 7.2
+    },
+    "20000": {
+      "macro_f1": 0.7322,
+      "vocab_size": 20000.0,
+      "n_features": 20000.0,
+      "neg_in_vocab": 12.0,
+      "seconds": 7.1
+    },
+    "50000": {
+      "macro_f1": 0.734,
+      "vocab_size": 50000.0,
+      "n_features": 50000.0,
+      "neg_in_vocab": 12.0,
+      "seconds": 8.1
+    },
+    "100000": {
+      "macro_f1": 0.7352,
+      "vocab_size": 100000.0,
+      "n_features": 100000.0,
+      "neg_in_vocab": 12.0,
+      "seconds": 8.3
+    },
+    "None": {
+      "macro_f1": 0.7309,
+      "vocab_size": 174874.0,
+      "n_features": 174874.0,
+      "neg_in_vocab": 12.0,
+      "seconds": 8.6
+    }
+  },
+  "max_len": {
+    "nosible": 256,
+    "news": 48,
+    "finentity": 160
+  },
+  "dedup_drops": {
+    "nosible": 2,
+    "news": 38,
+    "finentity": 0
+  },
+  "final_shapes": {
+    "nosible": {
+      "train": [
+        71342,
+        50000
+      ],
+      "val": [
+        14269,
+        50000
+      ],
+      "test": [
+        14368,
+        50000
+      ]
+    },
+    "news": {
+      "train": [
+        33797,
+        17340
+      ],
+      "val": [
+        7242,
+        17340
+      ],
+      "test": [
+        7243,
+        17340
+      ]
+    },
+    "finentity": {
+      "train": [
+        677,
+        1920
+      ],
+      "val": [
+        145,
+        1920
+      ],
+      "test": [
+        146,
+        1920
+      ]
+    }
+  },
+  "finentity_dropped": {
+    "same_label_duplicates": 2,
+    "conflicting_label_rows": 2
+  },
+  "finentity_entities": {
+    "rows": 2100,
+    "unresolved": 0,
+    "status": {
+      "exact": 1410,
+      "shifted": 690
+    }
+  },
+  "finentity_span_audit": {
+    "duplicate_rows": 0,
+    "misaligned": 0,
+    "ambiguous": 253,
+    "risky": 0,
+    "unresolved": 0,
+    "entity_rows": 2100
+  },
+  "sanity_val_macro_f1": {
+    "nosible": 0.7547,
+    "news": 0.711,
+    "finentity": 0.6539
+  }
+}

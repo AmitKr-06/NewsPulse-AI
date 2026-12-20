@@ -1,0 +1,25 @@
+{
+  "gold_mentions": 2100,
+  "gold_unique_surfaces": 1096,
+  "best_hf_model": "bert-base-NER",
+  "alias_entities": 728,
+  "alias_fuzzy_merges": 10,
+  "test_alias_key_coverage": 0.5457317073170732,
+  "link_acc_seed": 1.0,
+  "best_extractor_by_val": "Hybrid hf+rules",
+  "error_breakdown_test": {
+    "exact": 299,
+    "boundary": 22,
+    "missed": 7,
+    "spurious": 34
+  },
+  "records_total": 24658,
+  "org_link_rate": 0.1991907161398687,
+  "latency_ms_per_article": 57.5,
+  "production_extractor": "bert-base-NER (HF only for ORG) + alias linking",
+  "linker_weights": [
+    0.7,
+    0.15,
+    0.15
+  ]
+}

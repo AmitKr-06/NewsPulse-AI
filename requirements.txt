@@ -1,14 +1,75 @@
-ipython
-jupyterlab
-loguru
-matplotlib
-notebook
+# ---- PyTorch (installed separately with the CUDA build) ----
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+# torch
+# torchvision
+
+# Core data science 
 numpy
 pandas
-pip
-python-dotenv
-ruff
+scipy
 scikit-learn
+imbalanced-learn
+joblib
+pyarrow
+openpyxl
 tqdm
-typer
--e .
+
+# Visualization 
+matplotlib
+seaborn
+plotly
+
+# Notebook 
+jupyter
+ipykernel
+ipywidgets
+
+# NLP: preprocessing and classical NLP 
+nltk
+spacy
+beautifulsoup4
+lxml
+ftfy
+rapidfuzz            # company alias matching / entity resolution
+
+# NLP: transformers and fine-tuning 
+transformers
+datasets
+tokenizers
+huggingface_hub
+accelerate
+evaluate
+seqeval              # NER span-level precision / recall / F1
+sentencepiece
+sentence-transformers  # embeddings for entity linking and similarity
+
+# Time-series forecasting 
+statsmodels
+xgboost
+
+# Experiment tracking (optional but useful) 
+mlflow
+
+# Database 
+SQLAlchemy>=2.0,<3.0
+psycopg[binary]>=3.2,<4.0
+alembic>=1.14,<2.0
+
+# API 
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+httpx
+
+# Dashboard 
+streamlit
+
+# Config and environment 
+python-dotenv
+pyyaml
+
+# Testing and code quality 
+pytest
+pytest-cov
+ruff

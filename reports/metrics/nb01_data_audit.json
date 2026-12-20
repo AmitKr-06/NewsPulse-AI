@@ -1,0 +1,188 @@
+{
+  "dataset_sizes": {
+    "NOSIBLE": 100000,
+    "News Categories": 48322,
+    "FinEntity": 979,
+    "SENTiVENT": 288
+  },
+  "text_quality_pct": {
+    "NOSIBLE": {
+      "null": 0.0,
+      "empty_or_blank": 0.0,
+      "very_short (<20 chars)": 0.0,
+      "html_tags": 0.0,
+      "html_entities": 0.0,
+      "urls": 0.623,
+      "non_ascii_chars": 17.183,
+      "leading_trailing_space": 0.0
+    },
+    "News Categories": {
+      "null": 0.0,
+      "empty_or_blank": 0.0,
+      "very_short (<20 chars)": 0.0,
+      "html_tags": 0.0,
+      "html_entities": 0.0,
+      "urls": 0.0,
+      "non_ascii_chars": 5.136,
+      "leading_trailing_space": 0.0
+    },
+    "FinEntity": {
+      "null": 0.0,
+      "empty_or_blank": 0.0,
+      "very_short (<20 chars)": 0.0,
+      "html_tags": 0.0,
+      "html_entities": 0.0,
+      "urls": 0.102,
+      "non_ascii_chars": 5.107,
+      "leading_trailing_space": 29.316
+    },
+    "SENTiVENT": {
+      "null": 0.0,
+      "empty_or_blank": 0.0,
+      "very_short (<20 chars)": 0.0,
+      "html_tags": 0.0,
+      "html_entities": 0.0,
+      "urls": 0.347,
+      "non_ascii_chars": 4.861,
+      "leading_trailing_space": 0.0
+    }
+  },
+  "nosible_label_distribution": {
+    "neutral": 39309,
+    "positive": 36257,
+    "negative": 24434
+  },
+  "nosible_imbalance_ratio": 1.609,
+  "finentity_label_distribution": {
+    "neutral": 1130,
+    "positive": 503,
+    "negative": 498
+  },
+  "finentity_mixed_sentiment_docs_pct": 21.73,
+  "finentity_span_status": {
+    "ok": 2061,
+    "re-anchored": 70
+  },
+  "news_topic_distribution": {
+    "Politics & Government": 9930,
+    "Business & Economy": 9753,
+    "Sports": 8955,
+    "Technology & Science": 5092,
+    "Entertainment & Culture": 4170,
+    "Society & Lifestyle": 3470,
+    "Crime & Law": 3274,
+    "Environment & Climate": 1710,
+    "Health & Medicine": 1487,
+    "Education": 481
+  },
+  "news_genre_distribution": {
+    "Informational": 43098,
+    "Analysis": 2650,
+    "Feature": 1677,
+    "Opinion": 897
+  },
+  "text_length_words": {
+    "NOSIBLE": {
+      "mean_words": 92.6,
+      "p50": 89.0,
+      "p90": 150.0,
+      "p99": 170.0
+    },
+    "News Categories": {
+      "mean_words": 11.5,
+      "p50": 11.0,
+      "p90": 16.0,
+      "p99": 23.0
+    },
+    "FinEntity": {
+      "mean_words": 35.8,
+      "p50": 34.0,
+      "p90": 50.0,
+      "p99": 74.0
+    },
+    "SENTiVENT": {
+      "mean_words": 569.6,
+      "p50": 501.0,
+      "p90": 998.1,
+      "p99": 1336.6
+    }
+  },
+  "nosible_top10_source_share_pct": 17.13,
+  "news_date_range": {
+    "start": "2025-10-01 00:00:00+00:00",
+    "end": "2025-11-13 23:59:47+00:00",
+    "span_days": 44,
+    "verdict": "INSUFFICIENT for reliable forecasting: add a longer news source"
+  },
+  "duplicates": {
+    "NOSIBLE": {
+      "rows": 100000,
+      "exact_duplicates": 0,
+      "normalised_duplicates": 18,
+      "normalised_dup_%": 0.018000000000000002
+    },
+    "News Categories": {
+      "rows": 48322,
+      "exact_duplicates": 2,
+      "normalised_duplicates": 38,
+      "normalised_dup_%": 0.07863912917511692
+    },
+    "FinEntity": {
+      "rows": 979,
+      "exact_duplicates": 11,
+      "normalised_duplicates": 11,
+      "normalised_dup_%": 1.1235955056179776
+    },
+    "SENTiVENT": {
+      "rows": 288,
+      "exact_duplicates": 0,
+      "normalised_duplicates": 0,
+      "normalised_dup_%": 0.0
+    }
+  },
+  "nosible_conflicting_label_texts": 1,
+  "near_duplicate_pct_in_sample": {
+    "NOSIBLE": 0.09,
+    "News Categories": 0.53,
+    "FinEntity": 2.55
+  },
+  "cross_dataset_overlap_exact": {
+    "NOSIBLE": {
+      "NOSIBLE": 99982,
+      "News Categories": 0,
+      "FinEntity": 0,
+      "SENTiVENT": 0
+    },
+    "News Categories": {
+      "NOSIBLE": 0,
+      "News Categories": 48284,
+      "FinEntity": 0,
+      "SENTiVENT": 0
+    },
+    "FinEntity": {
+      "NOSIBLE": 0,
+      "News Categories": 0,
+      "FinEntity": 968,
+      "SENTiVENT": 0
+    },
+    "SENTiVENT": {
+      "NOSIBLE": 0,
+      "News Categories": 0,
+      "FinEntity": 0,
+      "SENTiVENT": 288
+    }
+  },
+  "cleaning_log": {
+    "nosible_start": 100000,
+    "nosible_after_blank_short": 100000,
+    "nosible_after_conflicts": 99998,
+    "nosible_after_dedup": 99981,
+    "news_start": 48322,
+    "news_after_missing": 48320,
+    "news_after_short": 48320,
+    "news_after_dedup": 48320,
+    "finentity_start": 979,
+    "finentity_after_dedup": 968,
+    "sentivent_note": "raw view 'sentivent_unified_document' kept unchanged"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "cleaning_replica_match": {
+    "tfidf": 0.9935,
+    "clean": 1.0
+  },
+  "imbalance_ratio": 1.609019967867799,
+  "class_weights": {
+    "negative": 1.3645,
+    "neutral": 0.848,
+    "positive": 0.9192
+  },
+  "lr_best": {
+    "feat": "uni",
+    "C": 1.0,
+    "class_weight": "balanced"
+  },
+  "svm_best": {
+    "C": 0.3,
+    "class_weight": "balanced",
+    "temperature": 0.5407188654516951
+  },
+  "nb_best": {
+    "algo": "multinomial",
+    "alpha": 1.0,
+    "fit_prior": true
+  },
+  "best_lr": {
+    "distilbert": 5e-05,
+    "finbert": 5e-05
+  },
+  "distilbert_epoch_val_macro_f1": [
+    0.8151,
+    0.8293
+  ],
+  "finbert_epoch_val_macro_f1": [
+    0.8253,
+    0.8418
+  ],
+  "selected_model": "EXP-06 FinBERT (fine-tuned)",
+  "val_macro_f1": 0.841834901922666,
+  "test_macro_f1": 0.8398648087885078,
+  "test_accuracy": 0.8376948775055679,
+  "best_per_class_test": {
+    "precision": {
+      "negative": 0.8318,
+      "neutral": 0.8506,
+      "positive": 0.8298
+    },
+    "recall": {
+      "negative": 0.8852,
+      "neutral": 0.7699,
+      "positive": 0.879
+    },
+    "f1": {
+      "negative": 0.8577,
+      "neutral": 0.8083,
+      "positive": 0.8537
+    },
+    "support": {
+      "negative": 3519,
+      "neutral": 5642,
+      "positive": 5207
+    }
+  },
+  "best_temperature": 1.461884457276842,
+  "split_leakage_gap_lr": {
+    "random": 0.7585530880135339,
+    "grouped": 0.7509312467644164
+  },
+  "group_cv_lr": {
+    "mean": 0.7520332161403993,
+    "std": 0.0067263214475422805
+  },
+  "domain_probe_agreement": {
+    "LR": 0.8,
+    "distilbert": 0.9,
+    "finbert": 1.0
+  },
+  "errors_test": {
+    "total": 2332,
+    "high_conf_ge_0_9": 425,
+    "top_confusion": "neutral->positive"
+  },
+  "pipeline_agreement": 1.0,
+  "latency_ms_per_article": 3.8
+}

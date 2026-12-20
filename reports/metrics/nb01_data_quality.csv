@@ -1,0 +1,5 @@
+,null,empty_or_blank,very_short (<20 chars),html_tags,html_entities,urls,non_ascii_chars,leading_trailing_space
+NOSIBLE,0.0,0.0,0.0,0.0,0.0,0.623,17.183,0.0
+News Categories,0.0,0.0,0.0,0.0,0.0,0.0,5.136,0.0
+FinEntity,0.0,0.0,0.0,0.0,0.0,0.102,5.107,29.316
+SENTiVENT,0.0,0.0,0.0,0.0,0.0,0.347,4.861,0.0

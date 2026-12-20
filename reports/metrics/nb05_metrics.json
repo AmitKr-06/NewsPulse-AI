@@ -1,0 +1,7 @@
+{
+  "partA_best": "E3b_marker+span pooling (target-aware)",
+  "partA_test_macro_f1_selected": 0.9184362711080268,
+  "partA_test_macro_f1_plain_finbert_ablation": 0.9254942150479675,
+  "partB_best": "B3 distilbert_sqrtweights",
+  "partB_test_macro_f1": 0.7995345430792108
+}

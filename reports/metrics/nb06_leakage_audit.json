@@ -1,0 +1,33 @@
+{
+  "agreement_by_split": {
+    "test": {
+      "accuracy_topic_insample": 0.8392,
+      "accuracy_topic_oof": NaN,
+      "accuracy_topic_pred": 0.8392,
+      "macro_f1_topic_insample": 0.7999,
+      "macro_f1_topic_oof": NaN,
+      "macro_f1_topic_pred": 0.7999
+    },
+    "train": {
+      "accuracy_topic_insample": 0.9651,
+      "accuracy_topic_oof": 0.8323,
+      "accuracy_topic_pred": 0.8323,
+      "macro_f1_topic_insample": 0.9611,
+      "macro_f1_topic_oof": 0.7895,
+      "macro_f1_topic_pred": 0.7895
+    },
+    "val": {
+      "accuracy_topic_insample": 0.842,
+      "accuracy_topic_oof": NaN,
+      "accuracy_topic_pred": 0.842,
+      "macro_f1_topic_insample": 0.8073,
+      "macro_f1_topic_oof": NaN,
+      "macro_f1_topic_pred": 0.8073
+    }
+  },
+  "daily_topic_wape_insample": 3.1173708920187795,
+  "daily_topic_wape_final": 4.3651538862806465,
+  "oof_training_rows": 33563,
+  "oof_missing_training_rows": 0,
+  "note": "Training headlines use five-fold out-of-fold topic predictions. Validation and test headlines use the selected NB05 topic model. Sentiment and NER models were trained on separate datasets."
+}

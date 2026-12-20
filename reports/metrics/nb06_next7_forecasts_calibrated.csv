@@ -1,0 +1,15 @@
+target,series,date,forecast,model,lo,hi
+volume_total,Total daily volume,2025-11-13,1291.83,EXP-03b Holt-Winters,1183.68,1357.26
+volume_total,Total daily volume,2025-11-14,1264.5,EXP-03b Holt-Winters,1158.63,1328.55
+volume_total,Total daily volume,2025-11-15,749.5,EXP-03b Holt-Winters,686.75,787.46
+volume_total,Total daily volume,2025-11-16,714.67,EXP-03b Holt-Winters,654.83,750.86
+volume_total,Total daily volume,2025-11-17,1180.83,EXP-03b Holt-Winters,1081.97,1240.64
+volume_total,Total daily volume,2025-11-18,1282.17,EXP-03b Holt-Winters,1174.82,1347.11
+volume_total,Total daily volume,2025-11-19,1289.14,EXP-03b Holt-Winters,1181.21,1354.44
+si_market,Market SI,2025-11-13,-10.78,EXP-02b MA(7),-12.9,-8.82
+si_market,Market SI,2025-11-14,-10.78,EXP-02b MA(7),-12.9,-8.82
+si_market,Market SI,2025-11-15,-10.78,EXP-02b MA(7),-12.9,-8.82
+si_market,Market SI,2025-11-16,-10.78,EXP-02b MA(7),-12.9,-8.82
+si_market,Market SI,2025-11-17,-10.78,EXP-02b MA(7),-12.9,-8.82
+si_market,Market SI,2025-11-18,-10.78,EXP-02b MA(7),-12.9,-8.82
+si_market,Market SI,2025-11-19,-10.78,EXP-02b MA(7),-12.9,-8.82
