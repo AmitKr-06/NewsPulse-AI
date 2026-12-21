@@ -1,0 +1,77 @@
+﻿services:
+
+  db:
+    image: postgres:16
+    container_name: newspulse-db
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-newspulse_ai}
+      POSTGRES_USER: ${POSTGRES_USER:-newspulse_user}
+      POSTGRES_PASSWORD: ${DOCKER_POSTGRES_PASSWORD:?Set DOCKER_POSTGRES_PASSWORD in .env.docker}
+
+    ports:
+      - "5433:5432"
+
+    volumes:
+      - newspulse_postgres_data:/var/lib/postgresql/data
+
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - pg_isready -U ${POSTGRES_USER:-newspulse_user} -d ${POSTGRES_DB:-newspulse_ai}
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  api:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      target: api
+
+    container_name: newspulse-api
+    restart: unless-stopped
+
+    environment:
+      ENVIRONMENT: production
+      LOG_LEVEL: INFO
+      DB_ECHO: "false"
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-newspulse_user}:${DOCKER_POSTGRES_PASSWORD:?Set DOCKER_POSTGRES_PASSWORD in .env.docker}@db:5432/${POSTGRES_DB:-newspulse_ai}
+
+    ports:
+      - "8001:8000"
+
+    depends_on:
+      db:
+        condition: service_healthy
+
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health', timeout=5)"
+      interval: 20s
+      timeout: 10s
+      retries: 10
+      start_period: 180s
+
+  frontend:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      target: frontend
+
+    container_name: newspulse-frontend
+    restart: unless-stopped
+
+    ports:
+      - "8080:80"
+
+    depends_on:
+      api:
+        condition: service_healthy
+
+volumes:
+  newspulse_postgres_data:

@@ -96,3 +96,8 @@ desktop.ini
 !data/external/.gitkeep
 !models/.gitkeep
 /models
+
+# MLflow artifact storage
+/mlartifacts/
+
+.env.docker

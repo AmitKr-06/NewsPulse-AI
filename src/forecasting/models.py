@@ -1,4 +1,4 @@
-﻿"""Reusable forecasting models for NewsPulse-AI.
+"""Reusable forecasting models for NewsPulse-AI.
 
 The public model contract is:
     forecast(series: pd.Series, horizon: int) -> np.ndarray
@@ -254,7 +254,7 @@ def forecast_arima(series: pd.Series, horizon: int) -> np.ndarray:
 def _weekend_features(dates: pd.DatetimeIndex) -> np.ndarray:
     """Create a weekend indicator."""
 
-    return np.asarray((dates.dayofweek >= 5).astype(float)).reshape(-1, 1)
+    return np.asarray((dates.day_of_week >= 5).astype(float)).reshape(-1, 1)
 
 
 def forecast_arima_weekend(series: pd.Series, horizon: int) -> np.ndarray:
@@ -305,7 +305,7 @@ def _xgb_features(history: list[float], target_date: pd.Timestamp) -> list[float
         float(np.mean(values[-3:])),
         float(np.mean(values[-7:])),
         float(np.mean(values[-14:])),
-        float(target_date.dayofweek >= 5),
+        float(target_date.day_of_week >= 5),
     ]
 
     return features

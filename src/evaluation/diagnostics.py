@@ -218,7 +218,16 @@ def normality_test(residuals: Any) -> Dict[str, Any]:
     values = _validate_residuals(residuals)
 
     if len(values) < 8:
-        raise ValueError("At least eight observations are required " "for the normality test.")
+        return {
+            "test": "D'Agostino-Pearson",
+            "statistic": None,
+            "p_value": None,
+            "significance_level": 0.05,
+            "normality_rejected": None,
+            "status": "insufficient_sample_size",
+            "required_observations": 8,
+            "observed_observations": int(len(values)),
+        }
 
     statistic, p_value = stats.normaltest(values)
 
