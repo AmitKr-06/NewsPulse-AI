@@ -1,0 +1,7 @@
+﻿forecasting:
+  dataset: data/processed/nb06_daily_panels.parquet
+  target: articles
+  validation_horizon: 7
+  test_horizon: 7
+  selection_metric: wape
+  output_dir: artifacts/dvc_forecasting
