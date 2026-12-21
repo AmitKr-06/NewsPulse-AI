@@ -101,3 +101,6 @@ desktop.ini
 /mlartifacts/
 
 .env.docker
+
+# Ignore frontend-generated documentation
+/frontend/README.md
